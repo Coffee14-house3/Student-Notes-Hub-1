@@ -8,8 +8,8 @@ A mobile-friendly **Course Notes Reader, Teacher Studio, and AI Smart Tutor** de
 
 When deployed with **GitHub Pages (Frontend)** + **Render (Backend)**, both portals share the same static deployment via hash routes:
 
-- **Student Study Portal:** `https://<your-github-username>.github.io/<repo-name>/#/student`
-- **Teacher / Faculty Studio:** `https://<your-github-username>.github.io/<repo-name>/#/teacher` (also accessible at `#/faculty`)
+- **Student Study Portal:** `https://coffee14-house3.github.io/Student-Notes-Hub-1/#/student`
+- **Teacher / Faculty Studio:** `https://coffee14-house3.github.io/Student-Notes-Hub-1/#/teacher` (also accessible at `#/faculty`)
 - **Backend Health Endpoint:** `https://<your-render-service>.onrender.com/api/health`
 
 ---
